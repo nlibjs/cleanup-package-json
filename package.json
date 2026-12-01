@@ -1,5 +1,6 @@
 {
 	"name": "@nlib/cleanup-package-json",
+	"description": "A command line tool to clean up package.json before publishing.",
 	"publishConfig": {
 		"access": "public"
 	},
